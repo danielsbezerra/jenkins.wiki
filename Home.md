@@ -8,3 +8,8 @@ Groovy vs Declarative
 
 # Utility
 * **Jenkins Job DSLs** can create **new pipeline jobs**
+
+# Jenkins slaves
+* Jenkins web UI in a small master node and other worker nodes (slaves)
+
+Easy to expand build capacity.
