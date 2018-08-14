@@ -1,3 +1,6 @@
+# Pipeline as a code
+## Groovy vs Declarative
+
 # Jenkins Pipelines vs Job DSL
 * Both have the capability to contribute in CI/CD process
 * Jenkins Job DSLs creates **new jobs**
