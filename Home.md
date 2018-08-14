@@ -10,6 +10,11 @@ Groovy vs Declarative
 * **Jenkins Job DSLs** can create **new pipeline jobs**
 
 # Jenkins slaves
-* Jenkins web UI in a small master node and other worker nodes (slaves)
 
-Easy to expand build capacity.
+Easy to expand build capacity. Jenkins web UI in a small master node and other worker nodes (slaves).
+
+## Architecture (Jenkins plugins)
+* EC2 - automatically starts new slave nodes.
+* Docker - spin up a slave container, runs a build and tear it down.
+* Elastic Container Service (ECS) - docker orchestrator in the cloud.
+
